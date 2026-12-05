@@ -1,0 +1,85 @@
+
+body{
+    background-color: #05080f !important;
+}
+
+/* navbar */
+
+.navbar-brand{
+    font-size: xx-large;
+    transform: translateY(7%);
+}
+
+.home-nav:hover{
+    color: blue !important;
+}
+
+.about-nav:hover{
+    color: blue !important;
+}
+
+.skills-nav:hover{
+    color: blue !important;
+}
+
+.projects-nav:hover{
+    color: blue !important;
+}
+
+.education-nav:hover{
+    color: blue !important;
+}
+
+.contact-nav:hover{
+    color: blue !important;
+}
+
+.hire-button:hover{
+    transform: translateY(-8%);
+    transition: transform 0.5s ease-in-out;
+    background-color: rgb(14, 14, 161) !important;
+
+}
+
+.moves{
+    transform: translateX(145%);
+}
+
+/* hero section */
+
+.hero-image{
+    border-radius: 7%;
+    transform: translateX(-20%);
+}
+
+.image{
+    width: 90%; 
+    height: 350px; 
+    transform: translateX(5%);
+    border-radius: 5%;
+}
+
+.image-tag{
+    line-height: 7px;
+    height: 50px !important;
+    text-align: center;
+}
+
+/* about section */
+
+.about{
+    height: 400px;
+    width: 85%;
+    transform: translateX(8%);
+}
+
+.education{
+    transform: translate(-10%,8%);
+    border-radius: 5%;
+}
+
+.education-content{
+    transform: translate(3%,15%);
+}
+
+/* skill section */
