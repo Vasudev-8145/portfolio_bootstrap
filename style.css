@@ -78,6 +78,10 @@ body{
     border-radius: 5%;
 }
 
+.education:hover{
+    border: 2px solid rgba(0,212,255,.45)
+}
+
 .education-content{
     transform: translate(3%,15%);
 }
@@ -175,16 +179,144 @@ body{
 /* project section */
 
 .project1{
-    width: 25%;
+    width: 23%;
     border-radius: 5%;
+    background-color: #101a2e;
+}
+
+.project1:hover{
+    border: 2px solid rgba(0,212,255,.45) !important;
+}
+
+.project1-content{
+    transform: translateX(4%);
+}
+
+.icon-container1{
+    width: 90%;
+    height: 120px;
+    border-radius: 7.5%;
+    transform: translate(5%,15%);
+    background-image: linear-gradient( 90.8deg,  rgba(27,53,68,1) 2.2%, rgba(110,180,135,1) 84% );
+    border: 1px solid #3b507d;
+}
+
+.b1{
+    background-color: #212a3d;
+}
+
+.b2{
+    background-color: #212a3d;
+}
+
+.b3{
+    background-color: #212a3d;
+}
+
+.b4{
+    background-color: #212a3d;
+    transform: translate(18%,25%);
 }
 
 .project2{
-    width: 25%;
+    width: 23%;
     border-radius: 5%;
+    background-color: #101a2e;
+}
+
+.project2:hover{
+    border: 2px solid rgba(0,212,255,.45) !important;
+}
+
+.project2-content{
+    transform: translateX(4%);
+}
+
+.icon-container2{
+    width: 90%;
+    height: 120px;
+    border-radius: 7.5%;
+    transform: translate(5%,15%);
+    background-image: radial-gradient( circle 855px at -5.3% 49%,  rgba(2,65,97,1) 0%, rgba(7,122,159,1) 41.3%, rgba(136,193,197,1) 100.2% );
+    border: 1px solid #3b507d;
+}
+
+.b5{
+    background-color: #212a3d;
+}
+
+.b6{
+    background-color: #212a3d;
+}
+
+.b7{
+    background-color: #212a3d;
+}
+
+.b8{
+    background-color: #212a3d;
+    transform: translate(18%,25%);
 }
 
 .project3{
-    width: 25%;
+    width: 23.5%;
+    border-radius: 5%;
+    background-color: #101a2e;
+}
+
+.project3:hover{
+    border: 2px solid rgba(0,212,255,.45) !important;
+}
+
+.project3-content{
+    transform: translateX(4%);
+}
+
+.icon-container3{
+    width: 90%;
+    height: 120px;
+    border-radius: 7.5%;
+    transform: translate(5%,15%);
+    background-image: linear-gradient( 109.6deg,  rgba(217,67,67,1) 11.2%, rgba(242,106,75,1) 100.6% );
+    border: 1px solid #3b507d;
+}
+
+.b9{
+    background-color: #212a3d;
+}
+
+.b10{
+    background-color: #212a3d;
+}
+
+.b11{
+    background-color: #212a3d;
+}
+
+.b12{
+    background-color: #212a3d;
+    transform: translate(18%,25%);
+}
+
+/* experience & certification */
+
+.experience-certificate{
+    height: 425px;
+    width: 85%;
+    transform: translateX(7%);
+}
+
+.certificate{
+    transform: translate(-10%,8%);
     border-radius: 5%;
 }
+
+.certificate:hover{
+    border: 2px solid rgba(0,212,255,.45)
+}
+
+.certificate-content{
+    transform: translate(13%,27%);
+}
+
+/* contact */
