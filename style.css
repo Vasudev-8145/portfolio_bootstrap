@@ -312,7 +312,7 @@ body{
 }
 
 .certificate:hover{
-    border: 2px solid rgba(0,212,255,.45)
+    border: 2px solid rgba(0,212,255,.45) !important;
 }
 
 .certificate-content{
@@ -320,3 +320,88 @@ body{
 }
 
 /* contact */
+
+.emailA{
+    transform: translate(10%,10%);
+}
+
+.email1{
+    line-height: 5px;
+}
+
+.email2{
+    line-height: 4px;
+}
+
+.emailB{
+    transform: translate(13%,10%);
+}
+
+.email3{
+    line-height: 5px;
+}
+
+.email4{
+    line-height: 4px;
+}
+
+.emailC{
+    transform: translate(14%,10%);
+}
+
+.email5{
+    line-height: 5px;
+}
+
+.email6{
+    line-height: 4px;
+}
+
+.hire{
+    transform: translate(-10%,-45%);
+    border-radius: 5%;
+}
+
+.hire:hover{
+    border: 2px solid rgba(0,212,255,.45) !important;
+}
+
+.email-button{
+    height: 50px;
+}
+
+.email-button:hover{
+    transform: translateY(-5%);
+    transition: transform 0.5s ease-in-out;
+    background-color: rgb(29, 63, 142) !important;
+}
+
+.linkedin-button{
+    height: 50px;
+}
+
+.linkedin-button:hover{
+    transform: translateY(-5%);
+    transition: transform 0.5s ease-in-out;
+    background-color: rgb(29, 63, 142) !important;
+}
+
+.github-button{
+    height: 50px;
+}
+
+.github-button:hover{
+    transform: translateY(-5%);
+    transition: transform 0.5s ease-in-out;
+    background-color: rgb(29, 63, 142) !important;
+}
+
+.download-button{
+    height: 50px;
+}
+
+.download-button:hover{
+    transform: translateY(-5%);
+    transition: transform 0.5s ease-in-out;
+    background-color: rgb(29, 63, 142) !important;
+}
