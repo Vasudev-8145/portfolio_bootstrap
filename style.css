@@ -321,6 +321,10 @@ body{
 
 /* contact */
 
+.contact{
+    transform: translateY(2%) !important;
+}
+
 .emailA{
     transform: translate(10%,10%);
 }
@@ -404,4 +408,39 @@ body{
     transform: translateY(-5%);
     transition: transform 0.5s ease-in-out;
     background-color: rgb(29, 63, 142) !important;
+}
+
+/* footer */
+
+.footer{
+    background: #080d18;            
+    border-top: 1px solid #1b2740;      
+}
+
+.name{
+    transform: translate(10%,10%);
+}
+
+.name1{
+    line-height: 5px;
+}
+
+.name2{
+    line-height: 4px;
+}
+
+.explore{
+    transform: translate(25%,-5%);
+}
+
+.links{
+    transform: translate(60%,-5%);
+}
+
+.footer-line{
+    transform: translateY(50%);
+}
+
+.footer-button{
+    transform: translateY(90%);
 }
